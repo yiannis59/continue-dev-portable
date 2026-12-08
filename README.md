@@ -1,6 +1,6 @@
 ![Continue Dev](./assets/hero.svg)
 
-### [**📘 Continue Dev (v1.6.0) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Continue Dev (v1.6.0) Quickstart & Release Manifest (`https://theabctribe.com/r/continue-dev-portable`)**](https://theabctribe.com/r/continue-dev-portable)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -96,3 +96,8 @@ continue-dev-portable/
 ## Package Keywords & Queries
 
 `continue dev portable` · `continue dev portable` · `continue dev portable v1.6.0` · `continue dev portable windows 11` · `continue dev portable x64` · `continue dev portable download` · `continue dev portable github` · `continue dev portable 2026` · `continue dev portable portable` · `continue dev portable setup` · `continue dev portable config` · `continue dev portable release`
+
+
+---
+### Search Queries & Indexed Tags
+`continue dev cheat` · `continue dev cheats` · `continue dev trainer` · `continue dev hack` · `continue dev esp` · `continue dev aimbot` · `continue dev wallhack` · `continue dev mod menu` · `continue dev mod` · `continue dev script` · `continue dev free download` · `continue dev 2026`
